@@ -73,6 +73,8 @@ export function ProjectSummary({
   }
 
   function renderPreview(visible) {
+    if (!screenshot?.src) return null;
+
     return (
       <div className={styles.preview}>
         <div className={styles.laptop} data-visible={visible}>

@@ -64,24 +64,26 @@ export default function Project() {
         </div>
       </section>
 
-      <section className={styles.shot}>
-        <div className={styles.frame}>
-          <div className={styles.frameBar} aria-hidden>
-            <span className={styles.dot} />
-            <span className={styles.dot} />
-            <span className={styles.dot} />
-            <span className={styles.frameUrl}>{screenshot.url}</span>
+      {screenshot?.src && (
+        <section className={styles.shot}>
+          <div className={styles.frame}>
+            <div className={styles.frameBar} aria-hidden>
+              <span className={styles.dot} />
+              <span className={styles.dot} />
+              <span className={styles.dot} />
+              <span className={styles.frameUrl}>{screenshot.url}</span>
+            </div>
+            <Image
+              src={screenshot.src}
+              placeholder={screenshot.placeholder}
+              width={screenshot.width}
+              height={screenshot.height}
+              sizes="(max-width: 768px) 92vw, 1100px"
+              alt={screenshot.alt}
+            />
           </div>
-          <Image
-            src={screenshot.src}
-            placeholder={screenshot.placeholder}
-            width={screenshot.width}
-            height={screenshot.height}
-            sizes="(max-width: 768px) 92vw, 1100px"
-            alt={screenshot.alt}
-          />
-        </div>
-      </section>
+        </section>
+      )}
 
       <section className={styles.body}>
         <div className={styles.article}>

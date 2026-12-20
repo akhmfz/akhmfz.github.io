@@ -9,7 +9,7 @@ import { Text } from '~/components/text';
 import { tokens } from '~/components/theme-provider/theme';
 import { Transition } from '~/components/transition';
 import { useFormInput } from '~/hooks';
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 import { cssProps, msToNum, numToMs } from '~/utils/style';
 import { baseMeta } from '~/utils/meta';
 import config from '~/config.json';
@@ -33,6 +33,7 @@ export const Contact = () => {
   const message = useFormInput('');
   const initDelay = tokens.base.durationS;
   const [sent, setSent] = useState(false);
+  const completeRef = useRef();
   const [submitting, setSubmitting] = useState(false);
   const [submitError, setSubmitError] = useState('');
 
@@ -135,9 +136,19 @@ export const Contact = () => {
           </form>
         )}
       </Transition>
-      <Transition unmount in={sent}>
+      <Transition
+        unmount
+        in={sent}
+        nodeRef={completeRef}
+        onEnter={() => completeRef.current?.focus()}
+      >
         {({ status, nodeRef }) => (
-          <div className={styles.complete} aria-live="polite" ref={nodeRef}>
+          <div
+            className={styles.complete}
+            aria-live="polite"
+            ref={nodeRef}
+            tabIndex={-1}
+          >
             <Heading level={3} as="h3" className={styles.completeTitle} data-status={status}>
               Message sent
             </Heading>

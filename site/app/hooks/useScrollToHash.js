@@ -12,6 +12,7 @@ export function useScrollToHash() {
     (hash, onDone) => {
       const id = hash.split('#')[1];
       const targetElement = document.getElementById(id);
+      if (!targetElement) return;
 
       targetElement.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth' });
 
@@ -23,7 +24,11 @@ export function useScrollToHash() {
 
           if (window.location.pathname === location.pathname) {
             onDone?.();
-            navigate(`${location.pathname}#${id}`, { scroll: false });
+            navigate(`${location.pathname}#${id}`, {
+              scroll: false,
+              // Avoid duplicate history entries when the hash is already in the URL
+              replace: window.location.hash === `#${id}`,
+            });
           }
         }, 50);
       };
