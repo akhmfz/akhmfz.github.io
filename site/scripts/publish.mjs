@@ -73,7 +73,7 @@ function head({ title, description, path: pagePath }) {
 <meta property="og:image" content="${siteUrl}/social-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Muhammad Akhmal — Financial Management student focused on Internal Audit, Risk & Compliance">
+<meta property="og:image:alt" content="Muhammad Akhmal — Financial Management student focused on Capital Markets & Investment">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${safeTitle}">
 <meta name="twitter:description" content="${safeDescription}">
@@ -86,7 +86,7 @@ const pages = {
     path: '/',
     title: pageTitles['/'],
     description:
-      'Financial Management student at UNIDA Gontor developing knowledge of internal audit, risk, compliance, and governance through study and independent analytical projects.',
+      'Financial Management student at UNIDA Gontor and chair of its Islamic Investment Gallery, building research tools for Indonesian stocks.',
   },
   'articles/index.html': {
     path: '/articles/',
@@ -98,13 +98,13 @@ const pages = {
     path: '/contact/',
     title: pageTitles['/contact/'],
     description:
-      'Send me a message about an internship, a project, or anything related to audit, risk, and financial controls.',
+      'Send me a message about an internship, a project, or anything related to capital markets and investment.',
   },
   'details/index.html': {
     path: '/details/',
     title: pageTitles['/details/'],
     description:
-      'Education and professional interests of Muhammad Akhmal Fauzi Saefurohman, a Financial Management student developing a foundation in internal audit, risk, and compliance.',
+      'Education and professional interests of Muhammad Akhmal Fauzi Saefurohman, a Financial Management student focused on capital markets and investment.',
   },
   'activities/index.html': {
     path: '/activities/',

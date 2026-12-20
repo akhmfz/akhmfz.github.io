@@ -19,7 +19,7 @@ export const meta = () => {
   return baseMeta({
     title: 'Contact',
     description:
-      'Send me a message about an internship, a project, or anything related to audit, risk, and financial controls.',
+      'Send me a message about an internship, a project, or anything related to capital markets and investment.',
     canonical: `${config.url}/contact/`,
   });
 };

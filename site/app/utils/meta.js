@@ -17,7 +17,7 @@ export function baseMeta({
     { name: 'description', content: description },
     { name: 'author', content: name },
     { property: 'og:image', content: ogImage },
-    { property: 'og:image:alt', content: 'Muhammad Akhmal — Financial Management student focused on Internal Audit, Risk & Compliance' },
+    { property: 'og:image:alt', content: 'Muhammad Akhmal — Financial Management student focused on Capital Markets & Investment' },
     { property: 'og:image:width', content: '1200' },
     { property: 'og:image:height', content: '630' },
     { property: 'og:title', content: titleText },

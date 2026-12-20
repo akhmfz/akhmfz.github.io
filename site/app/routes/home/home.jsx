@@ -13,8 +13,8 @@ import activityStyles from './home-content.module.css';
 
 export const meta = () => {
   return baseMeta({
-    title: 'Financial Management Student — Internal Audit, Risk & Compliance',
-    description: `Financial Management student at UNIDA Gontor developing knowledge of internal audit, risk, compliance, and governance through study and independent analytical projects.`,
+    title: 'Financial Management Student — Capital Markets & Investment',
+    description: `Financial Management student at UNIDA Gontor and chair of its Islamic Investment Gallery, building research tools for Indonesian stocks.`,
   });
 };
 

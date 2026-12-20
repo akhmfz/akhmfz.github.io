@@ -8,7 +8,7 @@ import styles from '~/pages/details.module.css';
 export const meta = () =>
   baseMeta({
     title: 'Details',
-    description: `Education and professional interests of ${config.fullName}, a Financial Management student developing a foundation in internal audit, risk, and compliance.`,
+    description: `Education and professional interests of ${config.fullName}, a Financial Management student focused on capital markets and investment.`,
     canonical: `${config.url}/details/`,
   });
 
