@@ -20,13 +20,13 @@ const ProfileText = ({ visible, titleId, headingAs }) => (
       <DecoderText text="Hi there" start={visible} delay={500} />
     </Heading>
     <Text className={styles.description} data-visible={visible} size="l" as="p">
-      I’m Akhmal, a Financial Management student.
-      My career interests are internal audit, controls, risk, compliance, and corporate
-      governance; I also build tools for capital-market analysis.
+      I’m Akhmal, a Financial Management student at UNIDA Gontor and a Bank Indonesia
+      scholarship recipient. I chair the university’s Islamic Investment Gallery, leading
+      a 15-member team that runs capital-market literacy programs.
     </Text>
     <Text className={styles.description} data-visible={visible} size="l" as="p">
-      I’m developing relevant knowledge through my studies and independent analytical
-      projects as I prepare for an internship in internal audit, risk, or compliance.
+      I’m training in internal audit and building my own capital-market analysis tools.
+      I’m looking for a 2027 internship in internal audit, risk, or compliance.
     </Text>
   </Fragment>
 );

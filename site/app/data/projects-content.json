@@ -64,7 +64,7 @@
   {
     "slug": "papan-gerak",
     "index": 2,
-    "title": "A technical dashboard built for IDX liquidity",
+    "title": "A four-part technical score for IDX stocks",
     "shortTitle": "Papan Gerak",
     "description": "Papan Gerak combines trend, momentum, volatility, and volume into one score, with three entry-trigger modes, position sizing, and JSON webhook alerts.",
     "meta": "Pine Script v6 · Technical dashboard",
