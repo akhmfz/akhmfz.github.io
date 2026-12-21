@@ -1,3 +1,4 @@
+import { Button } from '~/components/button';
 import { DecoderText } from '~/components/decoder-text';
 import { Heading } from '~/components/heading';
 import { Section } from '~/components/section';
@@ -100,6 +101,14 @@ export function Intro({ id, sectionRef, scrollIndicatorHidden, ...rest }) {
                   ))}
                 </div>
               </Heading>
+              <div className={styles.actions}>
+                <Button href="/#projects" iconEnd="arrow-right" onClick={handleScrollClick}>
+                  View projects
+                </Button>
+                <Button secondary href="/contact/">
+                  Get in touch
+                </Button>
+              </div>
             </header>
               <RouterLink
               to="/#projects"

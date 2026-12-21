@@ -146,6 +146,33 @@
   white-space: normal;
 }
 
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--spaceM);
+  margin-top: var(--spaceXL);
+
+  &:global {
+    animation: fade-in var(--durationL) ease 1.8s both;
+  }
+
+  @media (--mediaReduceMotion) {
+    &:global {
+      animation: none;
+    }
+  }
+
+  @media (--mediaMobile) {
+    margin-top: var(--spaceL);
+    gap: var(--spaceS);
+
+    & a {
+      min-height: 44px;
+    }
+  }
+}
+
 .positioning {
   margin: var(--spaceL) 0 0;
   color: var(--primary);

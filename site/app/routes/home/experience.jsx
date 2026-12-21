@@ -21,8 +21,12 @@ function Row({ period, role, org, detail, visible }) {
   );
 }
 
+const secondaryCategories = ['Administration', 'Teaching'];
+
 export const Experience = ({ id, visible, sectionRef }) => {
   const titleId = `${id}-title`;
+  const primaryRoles = roles.filter(({ category }) => !secondaryCategories.includes(category));
+  const moreRoles = roles.filter(({ category }) => secondaryCategories.includes(category));
 
   return (
     <Section
@@ -98,9 +102,19 @@ export const Experience = ({ id, visible, sectionRef }) => {
               })}
             </div>
             <div className={styles.list}>
-              {roles.map(item => (
+              {primaryRoles.map(item => (
                 <Row key={`${item.org}-${item.role}`} {...item} visible={show} />
               ))}
+              {moreRoles.length > 0 && (
+                <details className={styles.more}>
+                  <summary className={styles.moreSummary}>
+                    Show {moreRoles.length} more roles
+                  </summary>
+                  {moreRoles.map(item => (
+                    <Row key={`${item.org}-${item.role}`} {...item} visible={show} />
+                  ))}
+                </details>
+              )}
             </div>
             <div className={styles.header} data-secondary>
               <Divider
