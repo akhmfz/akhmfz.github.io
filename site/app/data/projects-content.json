@@ -1,7 +1,73 @@
 [
   {
-    "slug": "papan-instrumen",
+    "slug": "murrey-math-visual",
     "index": 1,
+    "title": "Testing whether a gold trading idea works",
+    "shortTitle": "Murrey Math Visual",
+    "description": "Murrey Math Visual maps price levels, supply and demand zones, and market structure on a gold chart. I then tested its zone rule, and found no proven edge.",
+    "meta": "Pine Script v6 · XAUUSD research",
+    "screenshot": {
+      "src": "/uploads/murrey-math-visual-tradingview.png",
+      "placeholder": "/uploads/murrey-math-visual-placeholder.jpg",
+      "width": 1440,
+      "height": 900,
+      "alt": "Murrey Math Visual on a five-minute gold chart in TradingView, showing price levels with supply and demand zones",
+      "url": "tradingview.com/chart · XAUUSD, 5 minutes"
+    },
+    "repo": "https://github.com/akhmfz/murrey-math-visual",
+    "summary": "A chart-only TradingView indicator for gold, built together with a test of its own supply and demand rule. The tool works as designed. The trading rule did not prove an edge, and that result is reported here as it came out. It is a research aid, not a buy or sell signal.",
+    "sections": [
+      {
+        "heading": "One chart, three layers",
+        "body": "A Murrey Math grid from -3/8 to +3/8 sets the price levels. Supply and demand zones are tracked from creation to retest and invalidation. Market structure marks each break of a previous swing, on closed candles only."
+      },
+      {
+        "heading": "A test that could say no",
+        "body": "In a separate test on gold, price moved in the favourable direction first in 51.4% of cases, with a 95% interval of 47% to 56%. That cannot be told apart from a coin flip."
+      },
+      {
+        "heading": "Checked again on broker tick data",
+        "body": "The rule was also run through the MetaTrader 5 Strategy Tester. Across 279 positions it lost money, with a profit factor of 0.82. A profit factor below 1 means losses were larger than gains."
+      },
+      {
+        "heading": "Changes are compared, not assumed",
+        "body": "Version 2.12 was compared with the previous version on 15,000 gold candles. The grid and all 28 supply and demand test series were identical, so the test results above still describe the current zone rule."
+      },
+      {
+        "heading": "Credit where it is due",
+        "body": "The level calculation is ported from EarnForex Murrey Math Line X, based on the original work of Vladislav Goshkov. The license and the list of changes are included with the source."
+      }
+    ],
+    "facts": [
+      {
+        "label": "Version",
+        "value": "v2.12.0"
+      },
+      {
+        "label": "Market",
+        "value": "XAUUSD"
+      },
+      {
+        "label": "Favourable first",
+        "value": "51.4%"
+      },
+      {
+        "label": "Profit factor",
+        "value": "0.82"
+      },
+      {
+        "label": "Proven edge",
+        "value": "No"
+      },
+      {
+        "label": "License",
+        "value": "MPL-2.0"
+      }
+    ]
+  },
+  {
+    "slug": "papan-instrumen",
+    "index": 2,
     "title": "Scoring Indonesian equities by sector",
     "shortTitle": "Papan Instrumen",
     "description": "Papan Instrumen turns dozens of fundamental data points into a sector-aware score, so a stock can be read at a glance instead of row by row.",
@@ -63,7 +129,7 @@
   },
   {
     "slug": "papan-gerak",
-    "index": 2,
+    "index": 3,
     "title": "A four-part technical score for IDX stocks",
     "shortTitle": "Papan Gerak",
     "description": "Papan Gerak combines trend, momentum, volatility, and volume into one score, with three entry-trigger modes, position sizing, and JSON webhook alerts.",
